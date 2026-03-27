@@ -1,0 +1,64 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100vw;
+  height: 100vh;
+  background-image: linear-gradient(to right, #2a7b9b, #57c785, #eddd53);
+
+  padding: 100px;
+  display: flex;
+  justify-content: space-between;
+}
+
+aside {
+  width: 27%;
+  padding: 10px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  height: 100%;
+  overflow-y: auto;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+.user {
+  background-color: white;
+  border-radius: 50px;
+  padding: 10px 15px;
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+.user:hover {
+  translate: 0 -3px;
+}
+.active {
+  border: 4px solid orange;
+}
+
+main {
+  width: 72%;
+  background-color: gainsboro;
+  padding: 12px 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+  height: 100%;
+  overflow-y: auto;
+}
+
+.post {
+  background-color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  box-shadow: 0 1px 5px black;
+}
